@@ -97,14 +97,17 @@ Language Model Configuration
 The chatbot uses:
 ChatOpenAI(    model="gpt-4o-mini",    temperature=0)
 A temperature of 0 is used to encourage consistent and deterministic answers.
+#
 Prompt Guardrails
 The assistant is instructed to:
+
 1. Answer only from the retrieved policy context.
 2. Avoid using outside knowledge.
 3. State when the answer is not available in the policy.
 4. Maintain a professional and concise tone.
 These instructions help reduce unsupported answers and hallucinations.
-Evaluation
+
+#Evaluation
 The notebook includes a golden test set containing questions that test both answer accuracy and refusal behavior.
 
 Example correctness questions include:
@@ -158,8 +161,9 @@ A cancellation within 48 hours of departure results in a 50% cancellation fee. T
 What is the best pizza in Rome?
 Expected behavior:
 The assistant should explain that the information is not available in the Voyage Travel Policy.
-Key Learning Outcomes
-This project demonstrates practical experience with:
+
+#Key Learning Outcomes
+##This project demonstrates practical experience with:
 - Retrieval-Augmented Generation
 - Semantic search
 - Vector databases
@@ -171,15 +175,15 @@ This project demonstrates practical experience with:
 - Retrieval tuning
 - Experiment tracking
 - Policy-based chatbot development
-Limitations
+# Limitations
 - The vector database is created in memory each time the notebook runs.
 - The chatbot can only answer questions covered by the travel policy.
 - Evaluation results depend on the language model evaluator.
 - The project requires an active OpenAI API key.
 - The notebook is designed as a prototype and does not include a production web interface.
 - The source policy is a single text document rather than a larger document collection.
-Potential Improvements
-Future improvements could include:
+# Potential Improvements
+## Future improvements could include:
 - Persisting the Chroma database
 - Adding citations to retrieved policy sections
 - Building a Streamlit or FastAPI interface
@@ -192,7 +196,8 @@ Future improvements could include:
 - Implementing user authentication
 - Adding logging and monitoring
 - Deploying the chatbot as a web application
-Author
+
+Author: Jessica Speas
 Created as a practical demonstration of Retrieval-Augmented Generation, semantic search, and LLM evaluation using a travel policy knowledge base.
 
-Is this conversation helpful so far?
+

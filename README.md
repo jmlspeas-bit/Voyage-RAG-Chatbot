@@ -27,7 +27,9 @@ The chatbot is designed to use only information retrieved from the provided trav
 └── README.md
 ```
 rag-notebook.ipynb
-The Jupyter Notebook contains the complete RAG workflow, including:
+
+#The Jupyter Notebook contains the complete RAG workflow, including:
+
 - Loading the travel policy
 - Inspecting the source document
 - Splitting the document into meaningful sections
@@ -40,7 +42,9 @@ The Jupyter Notebook contains the complete RAG workflow, including:
 - Testing refusal behavior
 - Comparing different retrieval values for k
 - Tracking experiments
+
 travel_policy.txt
+
 The source document containing the Voyage Travel & Refund Policy.
 Technologies Used
 - Python
@@ -76,9 +80,8 @@ GPT-4o-mini
 Policy-Based Answer
 Text Chunking Strategy
 The policy is written using Markdown headings. The notebook uses MarkdownHeaderTextSplitter to divide the document according to its structure:
-- # Title
-- ## Section
-- ### Subsection
+
+
 This approach keeps related policy content together and preserves the section metadata for each chunk.
 Embedding and Retrieval
 The project uses the OpenAI text-embedding-3-small model to convert policy chunks into numerical vectors.
